@@ -11,7 +11,7 @@ print("Test Start")
 
 response=client.chat.completions.create(
     model="llama-3.1-8b-instant",
-    messages=[{"role": "user","content":"Give me 5 weird facts about Elon Musk"}],
+    messages=[{"role": "user","content":"Which month has z in its name and in which language?"}],
     temperature=0.3
 )
 print(response.choices[0].message.content)
